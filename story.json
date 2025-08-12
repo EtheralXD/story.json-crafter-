@@ -1,0 +1,16 @@
+{
+  "1": {
+    "text": "first section of the story",
+    "next": "2",
+    "options": [
+      {
+        "label": "enter",
+        "next": "2"
+      }
+    ]
+  },
+  "2": {
+    "text": "testing",
+    "next": "3"
+  }
+}
